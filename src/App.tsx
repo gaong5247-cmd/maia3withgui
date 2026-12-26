@@ -350,7 +350,7 @@ export default function App() {
           <div className="brand-icon"><span>♞</span></div>
           <div className="brand-copy"><strong>MAIA<span>STUDIO</span></strong><small>HUMAN CHESS INTELLIGENCE</small></div>
         </div>
-        <div className="header-center"><span className="header-separator" /><span className="header-label">ANALYSIS WORKSPACE</span><span className="header-version">V 0.1</span></div>
+        <div className="header-center"><span className="header-separator" /><span className="header-label">ANALYSIS WORKSPACE</span><span className="header-version">V 0.2.1</span></div>
         <div className="header-right">
           <span className={'status-dot ' + (busy ? 'pulsing' : analysis ? 'online' : 'muted')} />
           <span className="header-engine-state">{engineStatus}</span>
